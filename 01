@@ -1,6 +1,9 @@
 #EXTM3U
 #EXTINF:0,TURBOMIIX 
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/chunks.m3u8
+#EXTINF:0,el chavo
+https://fulltv.lat:443/Gilberto2025/Gilberto2025/479438
+
 #EXTINF:0,villancicos Familia 
 https://ia801002.us.archive.org/13/items/navidad-2025/NAVIDAD%202025.ia.mp4
 #EXTINF:0,Villa 1
